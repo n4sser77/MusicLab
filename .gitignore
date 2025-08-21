@@ -6,6 +6,9 @@
 #useruploads directory
 uploads/
 
+#docker images
+*.tar
+
 # User-specific files
 *.rsuser
 *.suo
